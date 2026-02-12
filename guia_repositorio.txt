@@ -1,0 +1,10 @@
+PASOS PARA CREAR UN REPOSITORIO DESDE VS CODE:
+
+1. Crear carpeta del proyecto y abrirla en VS Code.
+2. Abrir Terminal (Ctrl + Shift + P -> "Terminal: Create New Terminal").
+3. Ejecutar 'git init' para iniciar seguimiento local.
+4. Ir a la pestaña "Source Control" (icono de red/nodos a la izquierda).
+5. Seleccionar "Publish to GitHub".
+6. Elegir Public/Private y confirmar archivos.
+7. Para el README con links usa: [Nombre]( ./NombreCarpeta/ )
+8. Sincronizar siempre: Commit -> Push (o Sync Changes).
